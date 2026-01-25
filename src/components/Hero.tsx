@@ -21,7 +21,7 @@ export default function Hero() {
               sets to cultural activities. I’ll be sharing my learnings,
               experiences, and growth right here.
             </p>
-            <div>hi</div>
+
             <div>
               <span
                 className='inline-block font-bold text-2xl animate-rocket cursor-pointer'
